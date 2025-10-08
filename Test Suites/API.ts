@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>API</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>dfd75fb6-6982-46ae-9022-4668815c80d8</testSuiteGuid>
+   <testCaseLink>
+      <guid>fb0dfb9f-6886-4451-b45e-cf8c5fe0a24a</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Insert Object</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>f086954f-ca28-4e9d-8ab5-987bc008f3ba</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/laptop</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>f086954f-ca28-4e9d-8ab5-987bc008f3ba</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>name</value>
+         <variableId>376dbe43-8ae2-438a-b978-1b9a835b42b8</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f086954f-ca28-4e9d-8ab5-987bc008f3ba</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>year</value>
+         <variableId>7419cd5e-a531-4da4-a364-3e604ffab17f</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f086954f-ca28-4e9d-8ab5-987bc008f3ba</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>price</value>
+         <variableId>d5dd0a38-42e1-440b-b782-5e111996a55e</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f086954f-ca28-4e9d-8ab5-987bc008f3ba</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>model</value>
+         <variableId>4897d347-f9ee-452d-91c2-d8ca9371a40e</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>f086954f-ca28-4e9d-8ab5-987bc008f3ba</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>size</value>
+         <variableId>c51e3f32-66e7-4446-aa35-c99e9e050fe1</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
